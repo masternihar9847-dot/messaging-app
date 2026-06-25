@@ -1,0 +1,56 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.project
+.settings/
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+/doc/api/
+/ios/.symlinks/
+/ios/Pods/
+/ios/Runner/GeneratedPluginRegistrant.*
+/ios/Flutter/Generated.xcconfig
+/ios/Flutter/flutter_export_environment.sh
+/android/app/src/main/java/io/flutter/plugins/
+/android/key.properties
+/android/.gradle/
+/android/local.properties
+/android/app/local.properties
+
+# Flutter-related
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+
+# webapp (Next.js)
+/webapp/node_modules/
+/webapp/.next/
+/webapp/out/
+/webapp/build/
+/webapp/.vercel/
+/webapp/*.tsbuildinfo
+/webapp/next-env.d.ts
+/webapp/.env*
+
+# functions (Node.js)
+/functions/node_modules/
+/functions/lib/
+/functions/npm-debug.log*
+
+# Firebase debug logs
+firebase-debug.log
+firestore-debug.log
+ui-debug.log

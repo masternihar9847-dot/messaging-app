@@ -1,0 +1,33 @@
+{
+  "name": "webapp",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.14.3",
+    "@grpc/proto-loader": "^0.8.1",
+    "date-fns": "^4.1.0",
+    "firebase": "^10.14.1",
+    "idb": "^8.0.3",
+    "lucide-react": "^1.14.0",
+    "next": "16.2.5",
+    "peerjs": "^1.5.5",
+    "protobufjs": "^8.3.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "react-hot-toast": "^2.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.5",
+    "typescript": "^5"
+  }
+}
